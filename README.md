@@ -8,7 +8,7 @@ I am a computer science student with a passion for programming and cloud computi
 
 ## Education
 
-- B.Tech in Computer Science, Gautam Buddha University, 2020 - Present, Cumulative GPA: 8.72 / 10
+- B.Tech in Computer Science, Gautam Buddha University, 2020 - 2024, Cumulative GPA: 9.04 / 10
 
 ## Links
 
