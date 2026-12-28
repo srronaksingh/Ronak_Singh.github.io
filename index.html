@@ -1,52 +1,152 @@
 <!DOCTYPE HTML>
-<html>
+<html lang="en">
 	<head>
 	<meta charset="utf-8">
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<title>Ronak Singh | Project Management, Marketing Operations & Analytics</title>
+	<title>Ronak Singh | PMO, Operations &amp; Analytics Portfolio</title>
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="description" content="Portfolio of Ronak Singh – Senior Executive in Drone Project Management & Marketing Operations, specializing in Power BI analytics and Google Apps Script automation." />
-	<meta name="keywords" content="Ronak Singh, Drone Project Management, Marketing Operations, Power BI, Google Apps Script, Parijat Industries, New Delhi" />
+	<meta name="description" content="Ronak Singh – Project & Program Management professional targeting Assistant Manager roles. INR 1 Cr+ spend governed, INR 3.5 Cr+ revenue (3.5x ROI), 11-state scaling, Power BI & Apps Script." />
+	<meta name="keywords" content="Ronak Singh, PMO, Assistant Manager, Drone Operations, Parijat Industries, Power BI, VBA, Google Apps Script, BRD, UAT" />
 	<meta name="author" content="Ronak Singh" />
 
-	<!-- Facebook and Twitter integration -->
-	<meta property="og:title" content="Ronak Singh – Portfolio"/>
-	<meta property="og:image" content=""/>
+	<meta property="og:title" content="Ronak Singh – PMO &amp; Operations Portfolio"/>
+	<meta property="og:description" content="2+ years managing INR 1 Cr+ operational spend, INR 3.5 Cr+ revenue, and 11-state scaling."/>
 	<meta property="og:url" content="https://srronaksingh.github.io/"/>
-	<meta property="og:site_name" content="Ronak Singh"/>
-	<meta property="og:description" content="Senior Executive – Drone Project Management & Marketing Operations | Power BI & Automation"/>
-	<meta name="twitter:title" content="Ronak Singh – Portfolio" />
-	<meta name="twitter:image" content="" />
-	<meta name="twitter:url" content="https://srronaksingh.github.io/" />
 	<meta name="twitter:card" content="summary" />
 
 	<link rel="shortcut icon" href="favicon.ico">
-
 	<link href="https://fonts.googleapis.com/css?family=Quicksand:300,400,500,700" rel="stylesheet">
 	<link href="https://fonts.googleapis.com/css?family=Playfair+Display:400,400i,700" rel="stylesheet">
-	
-	<!-- Animate.css -->
+
 	<link rel="stylesheet" href="css/animate.css">
-	<!-- Icomoon Icon Fonts-->
 	<link rel="stylesheet" href="css/icomoon.css">
-	<!-- Bootstrap  -->
 	<link rel="stylesheet" href="css/bootstrap.css">
-	<!-- Flexslider  -->
 	<link rel="stylesheet" href="css/flexslider.css">
-	<!-- Flaticons  -->
 	<link rel="stylesheet" href="fonts/flaticon/font/flaticon.css">
-	<!-- Owl Carousel -->
 	<link rel="stylesheet" href="css/owl.carousel.min.css">
 	<link rel="stylesheet" href="css/owl.theme.default.min.css">
-	<!-- Theme style  -->
 	<link rel="stylesheet" href="css/style.css">
 
-	<!-- Modernizr JS -->
 	<script src="js/modernizr-2.6.2.min.js"></script>
 	<!--[if lt IE 9]>
 	<script src="js/respond.min.js"></script>
 	<![endif]-->
 
+	<style>
+		html, body, #colorlib-page, #colorlib-main {
+			overflow-x: hidden;
+			max-width: 100%;
+		}
+		.kpi-strip {
+			display: grid;
+			grid-template-columns: repeat(4, minmax(0, 1fr));
+			gap: 12px;
+			margin: 18px 0 24px;
+		}
+		.kpi-card {
+			background: #f7f8fa;
+			border-left: 3px solid #2c98f0;
+			padding: 12px 14px;
+			border-radius: 2px;
+		}
+		.kpi-card strong {
+			display: block;
+			font-size: 18px;
+			color: #111;
+			line-height: 1.25;
+		}
+		.kpi-card span {
+			font-size: 12px;
+			color: #555;
+		}
+		.hero-split-slide {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			gap: 28px;
+			height: 100%;
+			padding: 40px 6%;
+			background: linear-gradient(135deg, #f9fafc 0%, #eef2f7 100%);
+		}
+		.hero-copy {
+			flex: 1 1 58%;
+			z-index: 2;
+		}
+		.hero-copy h1 {
+			font-size: 44px;
+			line-height: 1.12;
+			margin-bottom: 14px;
+			color: #111;
+		}
+		.hero-copy p {
+			font-size: 17px;
+			line-height: 1.6;
+			color: #333;
+			margin-bottom: 22px;
+		}
+		.hero-portrait-wrap {
+			flex: 0 0 310px;
+			max-width: 310px;
+			text-align: center;
+			z-index: 2;
+		}
+		.hero-portrait-wrap img {
+			width: 100%;
+			max-height: 440px;
+			object-fit: cover;
+			object-position: top center;
+			border-radius: 10px;
+			box-shadow: 0 14px 32px rgba(0, 0, 0, 0.14);
+			background: #fff;
+		}
+		.comp-grid {
+			display: grid;
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+			gap: 16px;
+		}
+		.comp-box {
+			background: #fafafa;
+			border: 1px solid #e6e8ec;
+			padding: 16px;
+			border-radius: 4px;
+		}
+		.comp-box h3 {
+			font-size: 15px;
+			margin-bottom: 8px;
+			color: #111;
+		}
+		@media screen and (max-width: 900px) {
+			.kpi-strip {
+				grid-template-columns: repeat(2, minmax(0, 1fr));
+			}
+			.hero-split-slide {
+				flex-direction: column-reverse;
+				justify-content: center;
+				text-align: center;
+				padding: 72px 20px 36px;
+				gap: 18px;
+			}
+			.hero-copy, .hero-portrait-wrap {
+				flex: none;
+				width: 100%;
+				max-width: 260px;
+			}
+			.hero-copy {
+				max-width: 100%;
+			}
+			.hero-portrait-wrap img {
+				max-height: 240px;
+				width: auto;
+				max-width: 100%;
+			}
+			.hero-copy h1 {
+				font-size: 32px;
+			}
+			.comp-grid {
+				grid-template-columns: 1fr;
+			}
+		}
+	</style>
 	</head>
 	<body>
 	<div id="colorlib-page">
@@ -56,17 +156,17 @@
 			<div class="text-center">
 				<div class="author-img" style="background-image: url(images/about.jpg);"></div>
 				<h1 id="colorlib-logo"><a href="index.html">Ronak Singh</a></h1>
-				<span class="position"><a href="#">Project &amp; Ops Lead</a> in New Delhi, India</span>
+				<span class="position"><a href="#">PMO &amp; Ops Lead</a> in New Delhi</span>
 			</div>
 			<nav id="colorlib-main-menu" role="navigation" class="navbar">
 				<div id="navbar" class="collapse">
 					<ul>
 						<li class="active"><a href="#" data-nav-section="home">Home</a></li>
-						<li><a href="#" data-nav-section="about">About</a></li>
-						<li><a href="#" data-nav-section="services">Achievements</a></li>
+						<li><a href="#" data-nav-section="about">Summary</a></li>
 						<li><a href="#" data-nav-section="experience">Experience</a></li>
-						<li><a href="#" data-nav-section="skills">Skills</a></li>
+						<li><a href="#" data-nav-section="skills">Competencies</a></li>
 						<li><a href="#" data-nav-section="education">Education</a></li>
+						<li><a href="#" data-nav-section="services">Awards</a></li>
 						<li><a href="#" data-nav-section="projects">Projects</a></li>
 						<li><a href="#" data-nav-section="work">Certifications</a></li>
 						<li><a href="#" data-nav-section="contact">Contact</a></li>
@@ -75,114 +175,152 @@
 			</nav>
 
 			<div class="colorlib-footer">
-				<p><small>&copy; Copyright <script>document.write(new Date().getFullYear());</script> All rights reserved. Made with <i class="icon-heart" aria-hidden="true"></i> by Ronak Singh</small></p>
+				<p><small>&copy; <script>document.write(new Date().getFullYear());</script> Ronak Singh</small></p>
 				<ul>
-					<li><a href="https://twitter.com/srronaksingh"><i class="icon-twitter2"></i></a></li>
-					<li><a href="https://www.instagram.com/srronaksingh/"><i class="icon-instagram"></i></a></li>
-					<li><a href="https://www.linkedin.com/in/srronaksingh"><i class="icon-linkedin2"></i></a></li>
-					<li><a href="https://github.com/srronaksingh"><i class="icon-github"></i></a></li>
+					<li><a href="https://twitter.com/srronaksingh" target="_blank" rel="noopener noreferrer"><i class="icon-twitter2"></i></a></li>
+					<li><a href="https://www.instagram.com/srronaksingh/" target="_blank" rel="noopener noreferrer"><i class="icon-instagram"></i></a></li>
+					<li><a href="https://www.linkedin.com/in/srronaksingh" target="_blank" rel="noopener noreferrer"><i class="icon-linkedin2"></i></a></li>
+					<li><a href="https://github.com/srronaksingh" target="_blank" rel="noopener noreferrer"><i class="icon-github"></i></a></li>
 				</ul>
 			</div>
-
 		</aside>
 
 		<div id="colorlib-main">
 			<section id="colorlib-hero" class="js-fullheight" data-section="home">
 				<div class="flexslider js-fullheight">
 					<ul class="slides">
-				   	<li style="background-image: url(images/img_bg_1.jpg);">
-				   		<div class="overlay"></div>
-				   		<div class="container-fluid">
-				   			<div class="row">
-					   			<div class="col-md-6 col-md-offset-3 col-md-pull-3 col-sm-12 col-xs-12 js-fullheight slider-text">
-					   				<div class="slider-text-inner js-fullheight">
-					   					<div class="desc">
-						   					<h1>Hi! <br>I'm Ronak</h1>
-						   					<h2>Senior Executive – Drone Project Management &amp; Marketing Operations at Parijat Industries India Ltd. Bridging B.Tech CS foundations with pan-India execution and workflow automation.</h2>
-											<p><a href="https://drive.google.com/file/d/1Al7U9I2NeZiX76gUeXu2MQ5-Db-iXuJU/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-learn">Download Resume <i class="icon-download4"></i></a></p>
-										</div>
-					   				</div>
-					   			</div>
-					   		</div>
-				   		</div>
-				   	</li>
-				   	<li style="background-image: url(images/img_bg_2.jpg);">
-				   		<div class="overlay"></div>
-				   		<div class="container-fluid">
-				   			<div class="row">
-					   			<div class="col-md-6 col-md-offset-3 col-md-pull-3 col-sm-12 col-xs-12 js-fullheight slider-text">
-					   				<div class="slider-text-inner">
-					   					<div class="desc">
-						   					<h1>I Build <br>Systems &amp; Scale Ops</h1>
-											<h2>Managing multi-state drone spraying operations, Strategic Marketing vendor workflows, Power BI dashboards, and custom Google Apps Script automation tools.</h2>
-											<p><a href="#" data-nav-section="projects" class="btn btn-primary btn-learn">View Projects <i class="icon-briefcase3"></i></a></p>
-										</div>
-					   				</div>
-					   			</div>
-					   		</div>
-				   		</div>
-				   	</li>
-				  	</ul>
-			  	</div>
+						<li>
+							<div class="hero-split-slide">
+								<div class="hero-copy">
+									<h1>Ronak Singh</h1>
+									<p>Project &amp; Program Management professional (2+ yrs; B.Tech CS, MBA Marketing pursuing) targeting Assistant Manager roles. Governed INR 1 Cr+ spend, INR 3.5 Cr+ revenue (3.5x ROI), and 470%+ scaling across 11 states.</p>
+									<p>
+										<a href="https://drive.google.com/file/d/1Al7U9I2NeZiX76gUeXu2MQ5-Db-iXuJU/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-learn">Download PMO Resume <i class="icon-download4"></i></a>
+									</p>
+								</div>
+								<div class="hero-portrait-wrap">
+									<img src="images/img_bg_1.jpg" alt="Ronak Singh portrait">
+								</div>
+							</div>
+						</li>
+						<li>
+							<div class="hero-split-slide">
+								<div class="hero-copy">
+									<h1>P&amp;L, SLA &amp; BI Execution</h1>
+									<p>Directing 100+ field personnel and 30+ vendor partners while shipping Power BI (DAX/Power Query), Excel VBA, Google Apps Script automation, and BRD/UAT product rollouts.</p>
+									<p>
+										<a href="#contact" data-nav-section="contact" class="btn btn-primary btn-learn">Hire / Connect <i class="icon-briefcase3"></i></a>
+									</p>
+								</div>
+								<div class="hero-portrait-wrap">
+									<img src="images/img_bg_2.jpg" alt="Ronak Singh field operations">
+								</div>
+							</div>
+						</li>
+					</ul>
+				</div>
 			</section>
 
 			<section class="colorlib-about" data-section="about">
 				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-12">
-							<div class="row row-bottom-padded-sm animate-box" data-animate-effect="fadeInLeft">
-								<div class="col-md-12">
-									<div class="about-desc">
-										<span class="heading-meta">About Me</span>
-										<h2 class="colorlib-heading">Who Am I?</h2>
-										<p><strong>Hi, I'm Ronak Singh</strong> — a <b>Senior Executive in Drone Project Management &amp; Drone Operation Lead</b> at <b>Parijat Industries India Ltd.</b> based in New Delhi. I lead pan-India drone spraying operations for the <b>Parijat Udaan</b> initiative across <b>11 states</b> while managing <b>Strategic Marketing vendor operations</b>, work-order workflows, and commercial coordination.</p>
-										<p>I hold a <b>B.Tech in Computer Science</b> from Gautam Buddha University (<b>9.04/10 CGPA</b>) and am currently pursuing a distance <b>MBA in Marketing</b> from the School of Open Learning, University of Delhi (DU SOL; <b>1st Year CGPA: 7.88/10</b>). Combining engineering discipline with business operations, I build enterprise <b>Power BI dashboards</b>, automated <b>Excel workbooks</b>, and custom <b>Google Apps Script web applications</b> that eliminate manual bottlenecks.</p>
-									</div>
-								</div>
-							</div>
-							<div class="row">
-								<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-									<div class="services color-1">
-										<span class="icon2"><i class="icon-bulb"></i></span>
-										<h3>Project Ops</h3>
-									</div>
-								</div>
-								<div class="col-md-3 animate-box" data-animate-effect="fadeInRight">
-									<div class="services color-2">
-										<span class="icon2"><i class="icon-globe-outline"></i></span>
-										<h3>Vendor Mgmt</h3>
-									</div>
-								</div>
-								<div class="col-md-3 animate-box" data-animate-effect="fadeInTop">
-									<div class="services color-3">
-										<span class="icon2"><i class="icon-data"></i></span>
-										<h3>Power BI</h3>
-									</div>
-								</div>
-								<div class="col-md-3 animate-box" data-animate-effect="fadeInBottom">
-									<div class="services color-4">
-										<span class="icon2"><i class="icon-phone3"></i></span>
-										<h3>Automation</h3>
-									</div>
-								</div>
-							</div>
+					<span class="heading-meta">Professional Summary</span>
+					<h2 class="colorlib-heading">PMO &amp; Program Governance</h2>
+					<p>Project &amp; Program Management professional (2+ years experience; B.Tech CS, MBA Marketing pursuing) targeting Assistant Manager roles. Combines P&amp;L and SLA governance with hands-on Power BI, Excel VBA/Power Query, BRD authoring, and workflow automation.</p>
+					<div class="kpi-strip">
+						<div class="kpi-card"><strong>INR 1 Cr+</strong><span>Operational spend governed</span></div>
+						<div class="kpi-card"><strong>INR 3.5 Cr+</strong><span>Project revenue (3.5x ROI)</span></div>
+						<div class="kpi-card"><strong>470%+</strong><span>Growth (4 to 11 states)</span></div>
+						<div class="kpi-card"><strong>100+ / 30+</strong><span>Field staff &amp; vendor partners</span></div>
+					</div>
+					<div class="hire">
+						<h2>Open to Assistant Manager PMO, Operations &amp; Analytics roles.</h2>
+						<a href="mailto:srronaksingh@gmail.com" class="btn-hire">srronaksingh@gmail.com</a>
+					</div>
+				</div>
+			</section>
 
-							<div class="row row-bottom-padded-sm animate-box" data-animate-effect="fadeInLeft">
-								<div class="col-md-12">
-									<div class="about-desc">
-										<p>Previously, as a <b>Microsoft Learn Student Ambassador (Beta)</b> and <b>GitHub Campus Expert 2023</b>, I built a community of 250+ students and organized technical sessions on Azure Fundamentals, Power Platforms, AI/ML, and Data Analysis.</p>
-										<p>I'm open to connecting on <b>Project Management, Marketing Operations, and Business Analytics</b> opportunities. Reach out at <b>srronaksingh@gmail.com</b> or <b>+91 9911310339</b>, or connect via <b>LinkedIn</b>, <b>GitHub</b>, and <b>Twitter</b> under <b>@srronaksingh</b>.</p>
-									</div>
+			<section class="colorlib-experience" data-section="experience">
+				<div class="colorlib-narrow-content">
+					<span class="heading-meta">Career</span>
+					<h2 class="colorlib-heading animate-box">Professional Experience</h2>
+					<div class="timeline-centered">
+						<article class="timeline-entry animate-box" data-animate-effect="fadeInLeft">
+							<div class="timeline-entry-inner">
+								<div class="timeline-icon color-1"><i class="icon-briefcase3"></i></div>
+								<div class="timeline-label">
+									<h2>Senior Executive Project Management &amp; Operations (Parijat Udaan) <span>Sep 2024 – Present</span></h2>
+									<p><b>Parijat Industries India Ltd. | New Delhi / Pan-India</b></p>
+									<ul>
+										<li><b>P&amp;L Ownership &amp; Commercial ROI:</b> Governed INR 1 Cr+ operational spend and supported INR 3.5 Cr+ revenue (3.5x ROI) via dynamic pricing, vendor rate negotiations, unit-cost optimization, and TDS/billing reconciliation.</li>
+										<li><b>Pan-India Program Scaling (470%+ Growth):</b> Scaled delivery nearly 6x from 3.5K to 20K+ acres (15K+ FY24–25; 20K+ FY25–26) across 4 to 11 states, directing 100+ ground personnel, pilots, and regional stakeholders.</li>
+										<li><b>Vendor Ecosystem &amp; SLA Governance:</b> Built and managed a 30+ partner network (150+ drone ecosystem; 20+ active vendors and 50+ units in FY25–26) plus creative vendors with strict SLAs and work-order controls.</li>
+										<li><b>Digital Product Delivery &amp; BRD Execution:</b> Authored BRDs and led UAT with MSSI/Dev to launch the SM Expense Tracker and enhance the Parijat Udaan booking app for 5,000+ users.</li>
+										<li><b>Executive BI &amp; Workflow Automation:</b> Engineered Power BI (DAX, Power Query), Excel VBA models, and Google Apps Script workflows for inventory, budget variance, 5-year forecasts, and territory ROI.</li>
+										<li><b>GTM Enablement &amp; Revenue Uplift:</b> Acquired 5,000+ new customers in FY25–26 and drove ~30% regional sales growth across digital, social, SMS, and field activation campaigns.</li>
+									</ul>
 								</div>
 							</div>
+						</article>
 
-							<div class="row">
-								<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft">
-									<div class="hire">
-										<h2>Always happy to collaborate on high-impact operations &amp; analytics.<br>Let's connect!</h2>
-										<a href="mailto:srronaksingh@gmail.com" class="btn-hire">Get in Touch</a>
-									</div>
+						<article class="timeline-entry animate-box" data-animate-effect="fadeInRight">
+							<div class="timeline-entry-inner">
+								<div class="timeline-icon color-2"><i class="icon-pen2"></i></div>
+								<div class="timeline-label">
+									<h2>Technical Project Intern <span>Dec 2023 – Jan 2024</span></h2>
+									<p><b>Gautam Buddha University | Greater Noida, India</b></p>
+									<ul>
+										<li>Architected and deployed an end-to-end Employee Payroll Management System (PHP, MySQL, HTML, CSS, JavaScript), automating payroll computation and relational database workflows.</li>
+									</ul>
 								</div>
+							</div>
+						</article>
+						<article class="timeline-entry begin animate-box"><div class="timeline-entry-inner"><div class="timeline-icon color-none"></div></div></article>
+					</div>
+				</div>
+			</section>
+
+			<section class="colorlib-skills" data-section="skills">
+				<div class="colorlib-narrow-content">
+					<span class="heading-meta">Core Competencies</span>
+					<h2 class="colorlib-heading animate-box">Governance, Ops, BI &amp; GTM</h2>
+					<div class="comp-grid">
+						<div class="comp-box">
+							<h3>Project &amp; Program Governance</h3>
+							<p>End-to-End Lifecycle, P&amp;L &amp; Budget Ownership, Scope &amp; Milestone Planning, Capacity Allocation, Work Order &amp; TDS Reconciliation, Risk Mitigation, Executive Reporting.</p>
+						</div>
+						<div class="comp-box">
+							<h3>Operations &amp; Vendor Management</h3>
+							<p>Multi-State Scaling, Vendor Onboarding &amp; Rate Negotiation, SLA &amp; Contract Compliance, Fleet/Supply Chain Coordination, Cross-Functional Leadership (100+ Team).</p>
+						</div>
+						<div class="comp-box">
+							<h3>BI, Product &amp; Automation</h3>
+							<p>Power BI (DAX, Power Query), Advanced Excel (VBA), Google Apps Script, Power Apps, BRD Authoring &amp; UAT, MIS &amp; Forecasting, SQL/MySQL, PHP, HTML/CSS/JS.</p>
+						</div>
+						<div class="comp-box">
+							<h3>Commercial &amp; GTM</h3>
+							<p>Pricing &amp; Margin Optimization, B2B/B2C Acquisition, Multi-Channel Campaigns, Regional Sales Enablement.</p>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="colorlib-education" data-section="education">
+				<div class="colorlib-narrow-content">
+					<span class="heading-meta">Education</span>
+					<h2 class="colorlib-heading animate-box">Academic Credentials</h2>
+					<div class="fancy-collapse-panel">
+						<div class="panel-group" id="accordion" role="tablist" aria-multiselectable="true">
+							<div class="panel panel-default">
+								<div class="panel-heading" role="tab" id="headingOne">
+									<h4 class="panel-title"><a data-toggle="collapse" data-parent="#accordion" href="#collapseOne" aria-expanded="true">MBA Marketing (Distance) – School of Open Learning, University of Delhi</a></h4>
+								</div>
+								<div id="collapseOne" class="panel-collapse collapse in"><div class="panel-body">Pursuing (2nd Year) | Yr 1 CGPA: 7.88/10</div></div>
+							</div>
+							<div class="panel panel-default">
+								<div class="panel-heading" role="tab" id="headingTwo">
+									<h4 class="panel-title"><a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapseTwo" aria-expanded="false">B.Tech in Computer Science – Gautam Buddha University, Greater Noida</a></h4>
+								</div>
+								<div id="collapseTwo" class="panel-collapse collapse"><div class="panel-body">2020–2024 | CGPA: 9.04/10</div></div>
 							</div>
 						</div>
 					</div>
@@ -191,725 +329,107 @@
 
 			<section class="colorlib-services" data-section="services">
 				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-							<span class="heading-meta">Recognition</span>
-							<h2 class="colorlib-heading">Achievements &amp; Awards</h2>
-						</div>
-					</div>
+					<span class="heading-meta">Awards &amp; Leadership</span>
+					<h2 class="colorlib-heading">Recognition</h2>
 					<div class="row row-pt-md">
-						<div class="col-md-4 text-center animate-box">
-							<div class="services color-1">
-								<span class="icon">
-									<i class="icon-bulb"></i>
-								</span>
-								<div class="desc">
-									<h3>Spotlight</h3>
-									<p><b>Employee of the Month</b></p><p>Parijat Industries (Jan 2026)</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 text-center animate-box">
-							<div class="services color-2">
-								<span class="icon">
-									<i class="icon-trophy"></i>
-								</span>
-								<div class="desc">
-									<h3>High Flyers</h3>
-									<p><b>Certificate of Appreciation</b></p><p>12th Annual Awards (FY 2025–26)</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 text-center animate-box">
-							<div class="services color-6">
-								<span class="icon">
-									<i class="icon-windows8"></i>
-								</span>
-								<div class="desc">
-									<h3>BETA</h3>
-									<p><b>Microsoft Learn Student Ambassador</b></p><p>Microsoft</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 text-center animate-box">
-							<div class="services color-4">
-								<span class="icon">
-									<i class="icon-github"></i>
-								</span>
-								<div class="desc">
-									<h3>GCE</h3>
-									<p><b>GitHub Campus Expert 2023</b></p><p>GitHub</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 text-center animate-box">
-							<div class="services color-5">
-								<span class="icon">
-									<i class="icon-code"></i>
-								</span>
-								<div class="desc">
-									<h3>5 Star</h3>
-									<p><b>C++ &amp; Problem Solving</b></p><p>HackerRank</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 text-center animate-box">
-							<div class="services color-3">
-								<span class="icon">
-									<i class="icon-google2"></i>
-								</span>
-								<div class="desc">
-									<h3>1599th</h3>
-									<p><b>Google’s Kickstart Farewell Round A</b></p><p>Google</p>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</section>
-
-			<section class="colorlib-experience" data-section="experience">
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-							<span class="heading-meta">Career</span>
-							<h2 class="colorlib-heading animate-box">Work Experience</h2>
-						</div>
-					</div>
-					<div class="row">
-						<div class="col-md-12">
-				         <div class="timeline-centered">
-					         <article class="timeline-entry animate-box" data-animate-effect="fadeInLeft">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-1">
-					                  <i class="icon-briefcase3"></i>
-					               </div>
-					               <div class="timeline-label">
-					                  <h2><a href="#">Senior Executive – Drone Project Management &amp; Drone Operation Lead</a> <span>Sep 2024 – Present</span></h2>
-					                  <p><b>Parijat Industries India Ltd. | New Delhi, India</b></p>
-					                  <ul>
-					                  	<li>Lead pan-India drone spraying operations for the <b>Parijat Udaan</b> initiative across <b>11 states</b>, overseeing scheduling, vendor coordination, and field execution.</li>
-					                  	<li>Manage <b>Strategic Marketing vendor operations</b>, including vendor onboarding, Work Order (WO) issuance, commercial tracking, and payment sign-off workflows.</li>
-					                  	<li>Build enterprise <b>Power BI dashboards</b> (DAX &amp; Power Query) and custom <b>Google Apps Script web apps</b> for inventory tracking, near-expiry stock risk, and 5-year sales/budget forecasting.</li>
-					                  	<li>Awarded <b>Parijat Spotlight Employee of the Month (Jan 2026)</b> and <b>Certificate of Appreciation</b> at the 12th Annual High Flyers Awards Celebration.</li>
-					                  </ul>
-					               </div>
-					            </div>
-					         </article>
-
-					         <article class="timeline-entry animate-box" data-animate-effect="fadeInRight">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-2">
-					                  <i class="icon-pen2"></i>
-					               </div>
-					               <div class="timeline-label">
-					                  <h2><a href="#">Technical Intern</a> <span>Dec 2023 – Jan 2024</span></h2>
-					                  <p><b>Gautam Buddha University | Greater Noida, India</b></p>
-					                  <ul>
-					                  	<li>Developed a full-stack <b>Employee Payroll Management System</b> using <b>PHP, MySQL, HTML, CSS, and JavaScript</b>.</li>
-					                  	<li>Streamlined payroll records, attendance tracking, and structured database reporting workflows.</li>
-					                  </ul>
-					               </div>
-					            </div>
-					         </article>
-
-					         <article class="timeline-entry begin animate-box" data-animate-effect="fadeInBottom">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-none"></div>
-					            </div>
-					         </article>
-					      </div>
-					   </div>
-				   </div>
-				</div>
-			</section>
-
-			<section class="colorlib-skills" data-section="skills">
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-							<span class="heading-meta">My Specialty</span>
-							<h2 class="colorlib-heading animate-box">My Skills</h2>
-						</div>
-					</div>
-					<div class="row">
-						<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft">
-							<p><b>PROJECT &amp; MARKETING OPERATIONS</b></p>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="progress-wrap">
-								<h3>Project Management</h3>
-								<div class="progress">
-								 	<div class="progress-bar color-1" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" style="width:90%">
-								    <span>90%</span>
-								  	</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-							<div class="progress-wrap">
-								<h3>Vendor Management</h3>
-								<div class="progress">
-								 	<div class="progress-bar color-2" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" style="width:85%">
-								    <span>85%</span>
-								  	</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="progress-wrap">
-								<h3>Pan-India Field Operations</h3>
-								<div class="progress">
-								 	<div class="progress-bar color-3" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" style="width:90%">
-								    <span>90%</span>
-								  	</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-							<div class="progress-wrap">
-								<h3>Strategic Marketing Ops</h3>
-								<div class="progress">
-								 	<div class="progress-bar color-4" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width:80%">
-								    <span>80%</span>
-								  	</div>
-								</div>
-							</div>
-						</div>
-					</div>
-
-					<div class="row">
-						<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft">
-							<p><b>ANALYTICS &amp; AUTOMATION</b></p>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="progress-wrap">
-								<h3>Power BI (DAX &amp; Power Query)</h3>
-								<div class="progress">
-								 	<div class="progress-bar color-1" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" style="width:90%">
-								    <span>90%</span>
-								  	</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-							<div class="progress-wrap">
-								<h3>Advanced Microsoft Excel</h3>
-								<div class="progress">
-								 	<div class="progress-bar color-5" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" style="width:90%">
-								    <span>90%</span>
-								  	</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="progress-wrap">
-								<h3>Google Apps Script &amp; Sheets</h3>
-								<div class="progress">
-								 	<div class="progress-bar color-3" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" style="width:85%">
-								    <span>85%</span>
-								  	</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-							<div class="progress-wrap">
-								<h3>SQL / MySQL</h3>
-								<div class="progress">
-								 	<div class="progress-bar color-4" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width:75%">
-								    <span>75%</span>
-								  	</div>
-								</div>
-							</div>
-						</div>
-					</div>
-
-					<div class="row">
-						<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft">
-							<p><b>PROGRAMMING, WEB &amp; CLOUD</b></p>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="progress-wrap">
-								<h3>HTML / CSS / JavaScript</h3>
-								<div class="progress">
-								 	<div class="progress-bar color-1" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" style="width:85%">
-								    <span>85%</span>
-								  	</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-							<div class="progress-wrap">
-								<h3>C++ / Java / Python</h3>
-								<div class="progress">
-								 	<div class="progress-bar color-2" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width:75%">
-								    <span>75%</span>
-								  	</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="progress-wrap">
-								<h3>Azure Cloud &amp; GCP</h3>
-								<div class="progress">
-								 	<div class="progress-bar color-6" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width:75%">
-								    <span>75%</span>
-								  	</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-							<div class="progress-wrap">
-								<h3>PHP &amp; React</h3>
-								<div class="progress">
-								 	<div class="progress-bar color-3" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100" style="width:65%">
-								    <span>65%</span>
-								  	</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</section>
-
-			<section class="colorlib-education" data-section="education">
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-							<span class="heading-meta">Education</span>
-							<h2 class="colorlib-heading animate-box">Education</h2>
-						</div>
-					</div>
-					<div class="row">
-						<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft">
-							<div class="fancy-collapse-panel">
-								<div class="panel-group" id="accordion" role="tablist" aria-multiselectable="true">
-									<div class="panel panel-default">
-									    <div class="panel-heading" role="tab" id="headingOne">
-									        <h4 class="panel-title">
-									            <a data-toggle="collapse" data-parent="#accordion" href="#collapseOne" aria-expanded="true" aria-controls="collapseOne">Master of Business Administration (MBA) | Marketing
-									            </a>
-									        </h4>
-									    </div>
-									    <div id="collapseOne" class="panel-collapse collapse in" role="tabpanel" aria-labelledby="headingOne">
-									         <div class="panel-body">
-									            <p>Pursuing a two-year distance MBA with Marketing as a core specialization from the <b>School of Open Learning, University of Delhi (DU SOL)</b>.</p>
-									            <ul>
-									            	<li>1st Year CGPA: 7.88 / 10 (2nd Year Ongoing)</li>
-									            	<li>New Delhi, India</li>
-									            </ul>
-									         </div>
-									    </div>
-									</div>
-									<div class="panel panel-default">
-									    <div class="panel-heading" role="tab" id="headingTwo">
-									        <h4 class="panel-title">
-									            <a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">Bachelor of Technology | Computer Science and Engineering
-									            </a>
-									        </h4>
-									    </div>
-									    <div id="collapseTwo" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingTwo">
-									        <div class="panel-body">
-									            <p>Graduated with a Bachelor of Technology degree in Computer Science and Engineering from <b>Gautam Buddha University</b>.</p>
-												<ul>
-													<li>Cum. GPA: 9.04 / 10</li>
-													<li>2020 – 2024 | Greater Noida, India</li>
-												</ul>
-									        </div>
-									    </div>
-									</div>
-									<div class="panel panel-default">
-									    <div class="panel-heading" role="tab" id="headingThree">
-									        <h4 class="panel-title">
-									            <a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapseThree" aria-expanded="false" aria-controls="collapseThree">Intermediate / 10+2 | PCM
-									            </a>
-									        </h4>
-									    </div>
-									    <div id="collapseThree" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingThree">
-									        <div class="panel-body">
-									            <p>Completed Intermediate / 10+2 from <b>Noida Public School</b> in 2019 with a focus on Physics, Chemistry, and Mathematics.</p>
-									        </div>
-									    </div>
-									</div> 
-								</div>
-							</div>
-						</div>
+						<div class="col-md-4 text-center animate-box"><div class="services color-1"><span class="icon"><i class="icon-bulb"></i></span><div class="desc"><h3>Spotlight Winner</h3><p>Employee of the Month (Jan 2026) – Parijat Industries</p></div></div></div>
+						<div class="col-md-4 text-center animate-box"><div class="services color-2"><span class="icon"><i class="icon-trophy"></i></span><div class="desc"><h3>Certificate of Appreciation</h3><p>Annual Awards (FY 2025–26) – 20K+ acres &amp; INR 3.5 Cr+</p></div></div></div>
+						<div class="col-md-4 text-center animate-box"><div class="services color-6"><span class="icon"><i class="icon-github"></i></span><div class="desc"><h3>2023 Leadership</h3><p>GCE Lead, MLSA Lead, Coding Lead (Techno Cultural Club)</p></div></div></div>
 					</div>
 				</div>
 			</section>
 
 			<section class="colorlib-projects" data-section="projects">
 				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-							<span class="heading-meta">Featured Work</span>
-							<h2 class="colorlib-heading animate-box">Projects</h2>
-						</div>
+					<span class="heading-meta">Systems &amp; Automation</span>
+					<h2 class="colorlib-heading animate-box">Featured Projects</h2>
+					<div class="timeline-centered">
+						<article class="timeline-entry animate-box">
+							<div class="timeline-entry-inner">
+								<div class="timeline-icon color-1"><i class="icon-data"></i></div>
+								<div class="timeline-label">
+									<h2>Enterprise Power BI &amp; VBA Forecasting Suite <span>Parijat Udaan</span></h2>
+									<p>Multi-page DAX/Power Query dashboards, Excel VBA models, and Google Apps Script workflows tracking inventory, budget variance, 5-year forecasts, and territory ROI.</p>
+								</div>
+							</div>
+						</article>
+						<article class="timeline-entry animate-box">
+							<div class="timeline-entry-inner">
+								<div class="timeline-icon color-2"><i class="icon-pen2"></i></div>
+								<div class="timeline-label">
+									<h2>SM Expense Tracker &amp; Booking App Rollout <span>BRD &amp; UAT</span></h2>
+									<p>Authored BRDs and drove UAT with MSSI/Dev to centralize operations and expense governance for 5,000+ users.</p>
+								</div>
+							</div>
+						</article>
+						<article class="timeline-entry animate-box">
+							<div class="timeline-entry-inner">
+								<div class="timeline-icon color-3"><i class="icon-code"></i></div>
+								<div class="timeline-label">
+									<h2>Employee Payroll Management System <span>Dec 2023 – Jan 2024</span></h2>
+									<p>Full-stack PHP, MySQL, HTML, CSS, and JavaScript application automating payroll computation and relational workflows.</p>
+								</div>
+							</div>
+						</article>
+						<article class="timeline-entry begin animate-box"><div class="timeline-entry-inner"><div class="timeline-icon color-none"></div></div></article>
 					</div>
-					<div class="row">
-						<div class="col-md-12">
-				         <div class="timeline-centered">
-					         <article class="timeline-entry animate-box" data-animate-effect="fadeInLeft">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-1">
-					                  <i class="icon-data"></i>
-					               </div>
-					               <div class="timeline-label">
-					                  <h2><a href="#">Enterprise Supply &amp; Forecasting Power BI Suite</a> <span>2026</span></h2>
-					                  <p>Multi-page executive Power BI dashboards engineered for Parijat Industries to drive operational visibility and commercial planning.</p>
-					                  <ul>
-					                  	<li>Built dynamic <b>DAX measures</b> and <b>Power Query</b> pipelines covering MSI reporting, depot, in-transit, and market inventory.</li>
-					                  	<li>Added dedicated views for <b>near-expiry stock risk</b> and <b>5-year sales &amp; budget forecasting</b>.</li>
-					                  </ul>
-					               </div>
-					            </div>
-					         </article>
-
-					         <article class="timeline-entry animate-box" data-animate-effect="fadeInRight">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-2">
-					                  <i class="icon-pen2"></i>
-					               </div>
-					               <div class="timeline-label">
-					                  <h2><a href="#">Drone Vendor Work Order Automation Web App</a> <span>2026</span></h2>
-					                  <p>Custom internal web application built on <b>Google Sheets &amp; Google Apps Script</b> to streamline vendor execution for the Parijat Udaan portfolio.</p>
-					                  <ul>
-					                  	<li>Automated <b>Work Order (WO) creation</b>, territory contact lookup, <b>PDF archiving</b>, and email dispatch workflows.</li>
-					                  	<li>Reduced manual coordination overhead across pan-India field operations.</li>
-					                  </ul>
-					               </div>
-					            </div>
-					         </article>
-
-					         <article class="timeline-entry animate-box" data-animate-effect="fadeInLeft">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-3">
-					                  <i class="icon-phone3"></i>
-					               </div>
-					               <div class="timeline-label">
-					                  <h2><a href="#">Business Card OCR Contact Scanner</a> <span>2026</span></h2>
-					                  <p>Camera-enabled web application developed in <b>Google Apps Script</b> to digitize physical business cards into structured contact databases.</p>
-					                  <ul>
-					                  	<li>Extracts contact fields and exports clean, structured <b>7-column Excel sheets</b> ready for CRM/vendor onboarding.</li>
-					                  </ul>
-					               </div>
-					            </div>
-					         </article>
-
-					         <article class="timeline-entry animate-box" data-animate-effect="fadeInRight">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-4">
-					                  <i class="icon-bulb"></i>
-					               </div>
-					               <div class="timeline-label">
-					                  <h2><a href="#">Cloud-Synced Trade Log Calendar</a> <span>Nov 2026</span></h2>
-					                  <p>Interactive web application deployed on <b>Google Apps Script</b> with <b>Google Drive persistence</b> for rule-based trade tracking.</p>
-					                  <ul>
-					                  	<li>Includes daily trade logging, performance review, and target-versus-actual growth tracking.</li>
-					                  </ul>
-					               </div>
-					            </div>
-					         </article>
-
-					         <article class="timeline-entry animate-box" data-animate-effect="fadeInLeft">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-5">
-					                  <i class="icon-code"></i>
-					               </div>
-					               <div class="timeline-label">
-					                  <h2><a href="https://srronaksingh.github.io/feedme.github.io/">Feed Me Website</a> <span>Dec 2022</span></h2>
-					                  <p>A social-impact web platform focused on tackling hunger and facilitating food donation awareness using <b>HTML, CSS, JavaScript, and PHP</b>.</p>
-					               </div>
-					            </div>
-					         </article>
-
-					         <article class="timeline-entry animate-box" data-animate-effect="fadeInRight">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-1">
-					                  <i class="icon-globe-outline"></i>
-					               </div>
-					               <div class="timeline-label">
-					                  <h2><a href="#">Migrating Monolithic Website to Microservices on GKE</a> <span>Dec 2022</span></h2>
-					                  <p>Decomposed a monolithic web application into independent containerized microservices deployed on <b>Google Kubernetes Engine (GKE)</b> for improved scalability.</p>
-					               </div>
-					            </div>
-					         </article>
-
-					         <article class="timeline-entry animate-box" data-animate-effect="fadeInLeft">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-2">
-					                  <i class="icon-pen2"></i>
-					               </div>
-					               <div class="timeline-label">
-					                  <h2><a href="#">Cruise Management System (C++)</a> <span>Feb 2021</span></h2>
-					                  <p>Designed a C++ application for passenger bookings, cabin assignments, and crew scheduling using file handling, error handling, and OOP concepts.</p>
-					               </div>
-					            </div>
-					         </article>
-
-					         <article class="timeline-entry begin animate-box" data-animate-effect="fadeInBottom">
-					            <div class="timeline-entry-inner">
-					               <div class="timeline-icon color-none"></div>
-					            </div>
-					         </article>
-					      </div>
-					   </div>
-				   </div>
 				</div>
 			</section>
 
 			<section class="colorlib-work" data-section="work">
 				<div class="colorlib-narrow-content">
+					<span class="heading-meta">Credentials</span>
+					<h2 class="colorlib-heading animate-box">Certifications</h2>
 					<div class="row">
-						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-							<span class="heading-meta">My</span>
-							<h2 class="colorlib-heading animate-box">Certifications</h2>
-						</div>
-					</div>
-					<div class="row row-bottom-padded-sm animate-box" data-animate-effect="fadeInLeft">
-						<div class="col-md-12">
-							<p class="work-menu"></p>
-						</div>
-					</div>
-					<div class="row">
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="project" style="background-image: url(images/img-01.jpg);">
-								<div class="desc">
-									<div class="con">
-										<h3><a href="https://drive.google.com/file/d/1YY0XBDfGZzaFZ02xkgIP-3gpWydQEgQo/view?usp=sharing">Introduction to Basic Game Development using Scratch</a></h3>
-										<span>P R O J E C T - C E R T I F I C A T E</span>
-										<p class="icon">
-											<span><a href="https://drive.google.com/file/d/1YY0XBDfGZzaFZ02xkgIP-3gpWydQEgQo/view?usp=sharing"><i class="icon-share3"></i></a></span>
-											<span><a><i class="icon-eye"></i> 97</a></span>
-										</p>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-							<div class="project" style="background-image: url(images/img-02.jpg);">
-								<div class="desc">
-									<div class="con">
-										<h3><a href="https://drive.google.com/file/d/1GYklxwUPAB8-Q2q2hnQ_K03lvjtA99Tb/view?usp=sharing">Google Cloud Big Data and Machine Learning Fundamentals</a></h3>
-										<span>C O U R S E - C E R T I F I C A T E</span>
-										<p class="icon">
-											<span><a href="https://drive.google.com/file/d/1GYklxwUPAB8-Q2q2hnQ_K03lvjtA99Tb/view?usp=sharing"><i class="icon-share3"></i></a></span>
-											<span><a><i class="icon-eye"></i> 87</a></span>
-										</p>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInTop">
-							<div class="project" style="background-image: url(images/img-03.jpg);">
-								<div class="desc">
-									<div class="con">
-										<h3><a href="https://drive.google.com/file/d/148oggTUO1TzQHq2uN19MY-3-dSDdg-Ma/view?usp=sharing">Developer Virtual Experience Program</a></h3>
-										<span>C O U R S E - C E R T I F I C A T E</span>
-										<p class="icon">
-											<span><a href="https://drive.google.com/file/d/148oggTUO1TzQHq2uN19MY-3-dSDdg-Ma/view?usp=sharing"><i class="icon-share3"></i></a></span>
-											<span><a><i class="icon-eye"></i> 98</a></span>
-										</p>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInBottom">
-							<div class="project" style="background-image: url(images/img-04.jpg);">
-								<div class="desc">
-									<div class="con">
-										<h3><a href="https://drive.google.com/file/d/1MdlPkIvJZmK9rhOZl4nIpHnu0LOA_ouh/view?usp=sharing">Microsoft Learn Student Ambassadors</a></h3>
-										<span>B E T A - C E R T I F I C A T E</span>
-										<p class="icon">
-											<span><a href="https://drive.google.com/file/d/1MdlPkIvJZmK9rhOZl4nIpHnu0LOA_ouh/view?usp=sharing"><i class="icon-share3"></i></a></span>
-											<span><a><i class="icon-eye"></i> 70</a></span>
-										</p>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="project" style="background-image: url(images/img-05.jpg);">
-								<div class="desc">
-									<div class="con">
-										<h3><a href="https://drive.google.com/file/d/1v62__8YnFtODYT2uqiarcEDiHVduwrZB/view?usp=sharing">Migrating a Monolithic Website to Microservices on Google Kubernetes Engine</a></h3>
-										<span>C O U R S E - C E R T I F I C A T E</span>
-										<p class="icon">
-											<span><a href="https://drive.google.com/file/d/1v62__8YnFtODYT2uqiarcEDiHVduwrZB/view?usp=sharing"><i class="icon-share3"></i></a></span>
-											<span><a><i class="icon-eye"></i> 93</a></span>
-										</p>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="project" style="background-image: url(images/img-06.jpg);">
-								<div class="desc">
-									<div class="con">
-										<h3><a href="https://drive.google.com/file/d/1JCVdSF9npmYOQzmt8DLwKbloBwbb7OAb/view?usp=sharing">How Google does Machine Learning</a></h3>
-										<span>C O U R S E - C E R T I F I C A T E</span>
-										<p class="icon">
-											<span><a href="https://drive.google.com/file/d/1JCVdSF9npmYOQzmt8DLwKbloBwbb7OAb/view?usp=sharing"><i class="icon-share3"></i></a></span>
-											<span><a><i class="icon-eye"></i> 87</a></span>
-										</p>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-							<div class="project" style="background-image: url(images/img-07.jpg);">
-								<div class="desc">
-									<div class="con">
-										<h3><a href="https://drive.google.com/file/d/1ypcfW2XX35zCt2zp9y_awhjlaUkDytty/view?usp=sharing">Data Visualisation: Empowering Business with Effective Insights</a></h3>
-										<span>C O U R S E - C E R T I F I C A T E</span>
-										<p class="icon">
-											<span><a href="https://drive.google.com/file/d/1ypcfW2XX35zCt2zp9y_awhjlaUkDytty/view?usp=sharing"><i class="icon-share3"></i></a></span>
-											<span><a><i class="icon-eye"></i> 65</a></span>
-										</p>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInTop">
-							<div class="project" style="background-image: url(images/img-08.jpg);">
-								<div class="desc">
-									<div class="con">
-										<h3><a href="https://drive.google.com/file/d/12eeqmTgXZbRaf2CLeuSUH6Po7jQMMyRv/view?usp=sharing">Classify Images of Clouds in the Cloud with AutoML Vision</a></h3>
-										<span>P R O J E C T - C E R T I F I C A T E</span>
-										<p class="icon">
-											<span><a href="https://drive.google.com/file/d/12eeqmTgXZbRaf2CLeuSUH6Po7jQMMyRv/view?usp=sharing"><i class="icon-share3"></i></a></span>
-											<span><a><i class="icon-eye"></i> 84</a></span>
-										</p>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInBottom">
-							<div class="project" style="background-image: url(images/img-09.jpg);">
-								<div class="desc">
-									<div class="con">
-										<h3><a href="https://drive.google.com/file/d/1BLjbSPYc5vWazbiMQMu--QNnNO2UbUdq/view?usp=sharing">Data Analytics and Visualization Virtual Experience</a></h3>
-										<span>C O U R S E - C E R T I F I C A T E</span>
-										<p class="icon">
-											<span><a href="https://drive.google.com/file/d/1BLjbSPYc5vWazbiMQMu--QNnNO2UbUdq/view?usp=sharing"><i class="icon-share3"></i></a></span>
-											<span><a><i class="icon-eye"></i> 57</a></span>
-										</p>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-							<div class="project" style="background-image: url(images/img-10.jpg);">
-								<div class="desc">
-									<div class="con">
-										<h3><a href="https://drive.google.com/file/d/1har8COTiE6uYgNjvxCw8KqY-Dga7Bl4g/view?usp=sharing">Google Cloud Fundamentals: Core Infrastructure</a></h3>
-										<span>C O U R S E - C E R T I F I C A T E</span>
-										<p class="icon">
-											<span><a href="https://drive.google.com/file/d/1har8COTiE6uYgNjvxCw8KqY-Dga7Bl4g/view?usp=sharing"><i class="icon-share3"></i></a></span>
-											<span><a><i class="icon-eye"></i> 70</a></span>
-										</p>
-									</div>
-								</div>
-							</div>
-						</div>
+						<div class="col-md-6 animate-box"><div class="project" style="background-image: url(images/img-02.jpg);"><div class="desc"><div class="con"><h3><a href="https://drive.google.com/file/d/1GYklxwUPAB8-Q2q2hnQ_K03lvjtA99Tb/view?usp=sharing" target="_blank">Google Cloud Big Data &amp; ML Fundamentals</a></h3><span>COURSE CERTIFICATE</span></div></div></div></div>
+						<div class="col-md-6 animate-box"><div class="project" style="background-image: url(images/img-07.jpg);"><div class="desc"><div class="con"><h3><a href="https://drive.google.com/file/d/1ypcfW2XX35zCt2zp9y_awhjlaUkDytty/view?usp=sharing" target="_blank">Data Visualisation: Effective Business Insights</a></h3><span>COURSE CERTIFICATE</span></div></div></div></div>
+						<div class="col-md-6 animate-box"><div class="project" style="background-image: url(images/img-09.jpg);"><div class="desc"><div class="con"><h3><a href="https://drive.google.com/file/d/1BLjbSPYc5vWazbiMQMu--QNnNO2UbUdq/view?usp=sharing" target="_blank">Data Analytics &amp; Visualization Virtual Experience</a></h3><span>COURSE CERTIFICATE</span></div></div></div></div>
+						<div class="col-md-6 animate-box"><div class="project" style="background-image: url(images/img-04.jpg);"><div class="desc"><div class="con"><h3><a href="https://drive.google.com/file/d/1MdlPkIvJZmK9rhOZl4nIpHnu0LOA_ouh/view?usp=sharing" target="_blank">Microsoft Learn Student Ambassadors (Beta)</a></h3><span>LEADERSHIP CERTIFICATE</span></div></div></div></div>
 					</div>
 				</div>
 			</section>
 
 			<section class="colorlib-contact" data-section="contact">
 				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-							<span class="heading-meta">Get in Touch</span>
-							<h2 class="colorlib-heading">Contact</h2>
-						</div>
-					</div>
+					<span class="heading-meta">Get in Touch</span>
+					<h2 class="colorlib-heading">Contact</h2>
 					<div class="row">
 						<div class="col-md-5">
-							<div class="colorlib-feature colorlib-feature-sm animate-box" data-animate-effect="fadeInLeft">
-								<div class="colorlib-icon">
-									<i class="icon-globe-outline"></i>
-								</div>
-								<div class="colorlib-text">
-									<p><a href="mailto:srronaksingh@gmail.com">srronaksingh@gmail.com</a></p>
-								</div>
-							</div>
-
-							<div class="colorlib-feature colorlib-feature-sm animate-box" data-animate-effect="fadeInLeft">
-								<div class="colorlib-icon">
-									<i class="icon-map"></i>
-								</div>
-								<div class="colorlib-text">
-									<p>New Delhi, India</p>
-								</div>
-							</div>
-
-							<div class="colorlib-feature colorlib-feature-sm animate-box" data-animate-effect="fadeInLeft">
-								<div class="colorlib-icon">
-									<i class="icon-phone"></i>
-								</div>
-								<div class="colorlib-text">
-									<p><a href="tel:+919911310339">+91 9911310339</a></p>
-								</div>
-							</div>
+							<div class="colorlib-feature colorlib-feature-sm"><div class="colorlib-icon"><i class="icon-globe-outline"></i></div><div class="colorlib-text"><p><a href="mailto:srronaksingh@gmail.com">srronaksingh@gmail.com</a></p></div></div>
+							<div class="colorlib-feature colorlib-feature-sm"><div class="colorlib-icon"><i class="icon-map"></i></div><div class="colorlib-text"><p>New Delhi, India</p></div></div>
+							<div class="colorlib-feature colorlib-feature-sm"><div class="colorlib-icon"><i class="icon-phone"></i></div><div class="colorlib-text"><p><a href="tel:+919911310339">+91 9911310339</a></p></div></div>
 						</div>
 						<div class="col-md-7 col-md-push-1">
-							<div class="row">
-								<div class="col-md-10 col-md-offset-1 col-md-pull-1 animate-box" data-animate-effect="fadeInRight">
-									<form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-										<div class="form-group">
-											<input type="text" name="name" class="form-control" placeholder="Name" required>
-										</div>
-										<div class="form-group">
-											<input type="email" name="email" class="form-control" placeholder="Email" required>
-										</div>
-										<div class="form-group">
-											<input type="text" name="subject" class="form-control" placeholder="Subject" required>
-										</div>
-										<div class="form-group">
-											<textarea name="message" id="message" cols="30" rows="7" class="form-control" placeholder="Message" required></textarea>
-										</div>
-										<input type="text" name="_gotcha" style="display:none">
-										<div class="form-group">
-											<button type="submit" class="btn btn-primary btn-send-message">Send Message</button>
-										</div>
-										<p id="form-status" style="margin-top:10px;"></p>
-									</form>
-								</div>
-							</div>
+							<form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+								<div class="form-group"><input type="text" name="name" class="form-control" placeholder="Name" required></div>
+								<div class="form-group"><input type="email" name="email" class="form-control" placeholder="Email" required></div>
+								<div class="form-group"><input type="text" name="subject" class="form-control" placeholder="Subject" required></div>
+								<div class="form-group"><textarea name="message" id="message" cols="30" rows="6" class="form-control" placeholder="Message" required></textarea></div>
+								<input type="text" name="_gotcha" style="display:none">
+								<div class="form-group"><button type="submit" class="btn btn-primary btn-send-message">Send Message</button></div>
+								<p id="form-status" style="margin-top:10px;"></p>
+							</form>
 						</div>
 					</div>
 				</div>
 			</section>
+		</div>
+	</div>
+	</div>
 
-		</div><!-- end:colorlib-main -->
-	</div><!-- end:container-wrap -->
-	</div><!-- end:colorlib-page -->
-
-	<!-- jQuery -->
 	<script src="js/jquery.min.js"></script>
-	<!-- jQuery Easing -->
 	<script src="js/jquery.easing.1.3.js"></script>
-	<!-- Bootstrap -->
 	<script src="js/bootstrap.min.js"></script>
-	<!-- Waypoints -->
 	<script src="js/jquery.waypoints.min.js"></script>
-	<!-- Flexslider -->
 	<script src="js/jquery.flexslider-min.js"></script>
-	<!-- Owl carousel -->
 	<script src="js/owl.carousel.min.js"></script>
-	<!-- Counters -->
 	<script src="js/jquery.countTo.js"></script>
-	
-	<!-- MAIN JS -->
 	<script src="js/main.js"></script>
-
 	<script>
 	(function () {
 		const form = document.getElementById("contact-form");
 		const status = document.getElementById("form-status");
 		if (!form) return;
-
 		form.addEventListener("submit", async function (e) {
 			e.preventDefault();
 			status.textContent = "Sending...";
@@ -923,14 +443,13 @@
 					form.reset();
 					status.textContent = "Message sent. Thanks for reaching out!";
 				} else {
-					status.textContent = "Could not send message. Please email srronaksingh@gmail.com.";
+					status.textContent = "Could not send message. Email srronaksingh@gmail.com.";
 				}
 			} catch (err) {
-				status.textContent = "Network error. Please email srronaksingh@gmail.com.";
+				status.textContent = "Network error. Email srronaksingh@gmail.com.";
 			}
 		});
 	})();
 	</script>
-
 	</body>
 </html>
